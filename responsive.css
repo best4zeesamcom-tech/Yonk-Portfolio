@@ -1,0 +1,64 @@
+@media (max-width: 720px){
+.nav-wrap{ flex-direction:column; align-items:flex-start }
+.nav{ gap:18px }
+}
+@media (max-width: 900px){
+.hero{ flex-direction:column; text-align:center }
+.hero-text h1{ font-size:36px }
+.hero-text p{ font-size:15px }
+}
+@media (max-width: 900px){
+.about{ flex-direction:column; text-align:center }
+}
+
+@media (max-width: 768px) {
+.footer-content {
+grid-template-columns: 1fr;
+gap: 30px;
+}
+
+.footer-bottom {
+flex-direction: column;
+text-align: center;
+}
+
+.footer-legal {
+justify-content: center;
+}
+}
+@media (max-width: 768px) {
+.portfolio-grid {
+grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+gap: 20px;
+}
+
+.portfolio-item {
+height: 220px;
+}
+
+.contact-container {
+grid-template-columns: 1fr;
+}
+}
+
+@media (max-width: 480px) {
+.portfolio-filter {
+gap: 10px;
+}
+
+.filter-btn {
+padding: 6px 15px;
+font-size: 13px;
+}
+
+.contact-form {
+padding: 20px;
+}
+}
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+@keyframes blink {
+  50% { border-color: transparent }
+}
